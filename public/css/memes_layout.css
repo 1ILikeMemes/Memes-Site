@@ -6,3 +6,38 @@ p
 {
     text-align: left;
 }
+/*Mobile Layout*/
+@media screen and (max-width: 780px)
+{
+    body
+    {
+        display: flex;
+        flex-flow: column;
+    }
+    .Desktop
+    {
+        display: none;
+    }
+}
+
+
+
+
+/*Desktop Layout*/
+@media screen and (min-width: 781px)
+{
+    .Mobile
+    {
+        display: none;
+    }
+
+    header nav ul
+    {
+    display: flex;
+    }
+    header nav ul li
+    {
+        margin: 10px;
+        padding: 20px;
+    }
+}
