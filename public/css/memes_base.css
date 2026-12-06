@@ -1,57 +1,91 @@
-@media (prefers-color-scheme: light)
-{
-body { text-align: center;}
+/*Global Styles*/
+body 
+{ 
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+}
 h1
 {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size:4em;
+    font-size: 4em;
+}
+p
+{
+    font-size:2em;
+    text-align: left;
+    text-wrap-mode: nowrap;
+}
+a
+{
+    text-decoration: none;
+}
+
+
+
+
+/*Light Mode*/
+@media (prefers-color-scheme: light)
+{
+h1
+{
     color:green;
 }
 
 p 
 {
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    font-size:2em;
     color:red;
-    text-align: left;
-    text-wrap-mode: nowrap;
 }
 }
 
+
+
+
+/*Dark Mode*/
 @media (prefers-color-scheme: dark)
 {
 body
 {
-    background-color: rgb(74, 74, 74);
+    background-color: rgb(0, 127, 55);
 }
 h1
 {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size:4em;
     color: cyan;
 }
-
 p 
 {
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    font-size:2em;
     color: orange;
-    text-wrap-mode: nowrap;
+}
+header nav
+{
+    background-color: rgb(0, 80, 35);
 }
 }
 
-@media screen
-{
-.Mobile
-{
-    display: hidden;
-}
-}
 
-@media screen
+
+
+/*Mobile Styles*/
+@media screen and (max-width: 480px)
 {
 .Desktop
 {
     display: hidden;
 }
 }
+
+
+
+
+/*Desktop Styles*/
+@media screen and (min-width: 481px)
+{
+    .Mobile
+    {
+        display: hidden;
+    }
+    header nav ul
+    {
+        list-style-type: none;
+    }
+}
+
