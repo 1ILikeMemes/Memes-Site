@@ -17,6 +17,7 @@ p
     text-wrap-mode: nowrap;
 }
 }
+
 @media (prefers-color-scheme: dark)
 {
 body
@@ -36,5 +37,21 @@ p
     font-size:2em;
     color: orange;
     text-wrap-mode: nowrap;
+}
+}
+
+@media screen
+{
+.Mobile
+{
+    display: hidden;
+}
+}
+
+@media screen
+{
+.Desktop
+{
+    display: hidden;
 }
 }
