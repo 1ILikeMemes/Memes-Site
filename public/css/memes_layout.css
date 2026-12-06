@@ -9,11 +9,6 @@ p
 /*Mobile Layout*/
 @media screen and (max-width: 780px)
 {
-    body
-    {
-        display: flex;
-        flex-flow: column;
-    }
     .Desktop
     {
         display: none;
